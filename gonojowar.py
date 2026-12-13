@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 
 def predict():
-    os.chdir('/home/abrar11648/tensorflow-for-poets-2')
+    os.chdir('')
     b = subprocess.Popen("python -m scripts.label_image \
       --graph=tf_files/retrained_graph.pb  \
       --image=tf_files/frame.jpg", shell=True, stdout=subprocess.PIPE).stdout
@@ -105,7 +105,7 @@ def sub_three(mirror=False):
 
         cv2.imshow('Tracker Cam', resized_cropped)
 
-        cv2.imwrite("/home/abrar11648/tensorflow-for-poets-2/tf_files/frame.jpg", resized_cropped)
+        cv2.imwrite("", resized_cropped)
 
         # time.sleep(1)
 

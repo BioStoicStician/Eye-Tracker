@@ -1,5 +1,5 @@
 import sys
-sys.path.append("/home/abrar11648/darkflow/")
+sys.path.append("")
 from gonojowar import *
 
 
